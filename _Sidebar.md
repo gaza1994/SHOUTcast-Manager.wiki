@@ -1,1 +1,1 @@
-If you arse needing help, please open a new issue.
+If you are needing help, please open a new issue.
