@@ -4,7 +4,7 @@
 
 3. Create a MySQL database and a user
 
-4. Go to the URL you uploaded the files to (EG: http://shoutcast.yourdomain.tld/)
+4. Go to the URL you uploaded the files to (EG: http://shoutcast.yourdomain.tld)
 
 Follow the directions through the step-by-step installation pages. Some of the work will be done for you.
 Main steps:
